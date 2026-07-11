@@ -2754,7 +2754,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "open_lightning_trigger:SJ1-2503A"
+		(symbol "conifarad:SJ1-2503A"
 			(pin_names
 				(offset 1.016)
 			)
@@ -7511,7 +7511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "open_lightning_trigger:SJ1-2503A")
+		(lib_id "conifarad:SJ1-2503A")
 		(at 196.85 135.89 180)
 		(unit 1)
 		(exclude_from_sim no)

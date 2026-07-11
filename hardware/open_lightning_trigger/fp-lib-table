@@ -1,4 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "open_lightning_trigger")(type "KiCad")(uri "${KIPRJMOD}/libraries/open_lightning_trigger.pretty")(options "")(descr ""))
-)

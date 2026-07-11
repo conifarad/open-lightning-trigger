@@ -9354,7 +9354,7 @@
 			(uuid "bff4448a-f44e-47fc-ab83-52b09fd075b6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/TS11-674-153-BK-160-RA-D.step"
+		(model "3d_models/TS11-674-153-BK-160-RA-D.step"
 			(offset
 				(xyz 0 -2.05 4)
 			)
@@ -10726,7 +10726,7 @@
 			(uuid "bb3402da-f5a2-4b90-8a1e-815c700678aa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/KEYSTONE_2468.step"
+		(model "3d_models/KEYSTONE_2468.step"
 			(offset
 				(xyz 30.275 -5.075 9.75)
 			)
@@ -11431,7 +11431,7 @@
 			(uuid "eed8aec0-a201-46b3-9239-e92aaa769c3e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/SAMESKY_SJ1-2503A.step"
+		(model "3d_models/SAMESKY_SJ1-2503A.step"
 			(offset
 				(xyz 0 1 2.7)
 			)
@@ -11753,7 +11753,7 @@
 			(uuid "1cdcae8f-0071-460a-b70d-0c6a9042860a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/SLW-1298856-5A-RA-N-D.step"
+		(model "3d_models/SLW-1298856-5A-RA-N-D.step"
 			(offset
 				(xyz 0 2.8 1)
 			)
@@ -12373,7 +12373,7 @@
 			(uuid "92295965-c1dd-4184-82ca-2fd42aee5a73")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/SLW-1298856-5A-RA-N-D.step"
+		(model "3d_models/SLW-1298856-5A-RA-N-D.step"
 			(offset
 				(xyz 0 2.8 1)
 			)
