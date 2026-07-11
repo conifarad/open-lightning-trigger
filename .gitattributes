@@ -1,0 +1,4 @@
+* text=auto
+
+*.kicad_dru text eol=lf
+*.kicad_pro text eol=lf

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "open_lightning_trigger")(type "KiCad")(uri "${KIPRJMOD}/libraries/open_lightning_trigger.kicad_sym")(options "")(descr ""))
+)

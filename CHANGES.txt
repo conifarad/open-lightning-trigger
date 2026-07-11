@@ -1,0 +1,3 @@
+Changes to hardware as required by CERN-OHL-P v2:
+
+2026-07-10: Initial revision
