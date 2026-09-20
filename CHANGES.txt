@@ -1,3 +1,4 @@
 Changes to hardware as required by CERN-OHL-P v2:
 
 2026-07-10: Initial revision
+2026-09-19: Finalized licensing, added cover photo

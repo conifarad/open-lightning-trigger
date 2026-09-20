@@ -4,7 +4,9 @@ A low-cost optical camera trigger for lightning and other phenomena, based on th
 
 ⚠️ **This is a beta version. It has only been minimally tested to confirm basic functionality. Build at your own risk!**
 
-![Cover photo](docs/images/main.png)
+![Sample photo](docs/images/sample_photo.jpg)
+
+![Cover photo](docs/images/device.png)
 
 ## Introduction
 
@@ -77,7 +79,8 @@ Improvements to the analog circuitry are needed to address these issues.
 ## License
 
 Files in the `enclosure`, `hardware`, and `simulation` folders are licensed under CERN-OHL-P v2.
+See [LICENSE-CERN-OHL-P](LICENSE-CERN-OHL-P) for details.
 
-All other files are under the MIT license.
+The above readme as well as files in the `docs` folder are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-See the LICENSE-MIT and LICENSE-CERN-OHL-P files for details.
+All other files are under the MIT license. See [LICENSE-MIT](LICENSE-MIT) for details.
